@@ -51,16 +51,20 @@ Built on Dr. Matt Mahoney's ZPAQ technology, zpaqfranz goes far beyond tradition
 
 - **Blazing-fast compression** - hardware acceleration, massive multicore parallelism and high-speed SSD support.
 - **1 GB/s+ real-world throughput** - scales from low-power NAS devices to high-end workstations and servers.
+
+### Compressing debian 12 VM, Ryzen 7950X3D, NVMe to NVMe  
+https://github.com/user-attachments/assets/22063f01-5e68-4eae-aec8-9f9e1c60f427
 - **Advanced deduplication** - avoid storing the same data twice, saving storage space and bandwidth.
 - **Fully portable** - no installation required.
 
-### Update (NVMe to NVMe) on AMD Ryzen 7900 of ~480GB Windows 11 C: 
-https://github.com/user-attachments/assets/935ad7c7-eeb0-4ef3-babf-6ce03fd22c72
 
 #### 💾 Live Backup & Disaster Recovery
 
 - **Live Windows disk imaging** - back up the C: partition without shutting down the computer.
 - **Sub-30-second incremental image updates** - powered by deduplication, without installing backup software.
+### Update (NVMe to NVMe) on AMD Ryzen 7900 of ~480GB Windows 11 C: 
+https://github.com/user-attachments/assets/935ad7c7-eeb0-4ef3-babf-6ce03fd22c72
+
 - **Mount archives as filesystems** - browse backup contents and recover individual files with ease.
 - **File-level backup and restore of C:** - back up and restore Windows system files with maximum compression efficiency.
 - **Versioned backups** - recover previous versions of your data without losing backup history.
