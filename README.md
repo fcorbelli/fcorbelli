@@ -54,6 +54,9 @@ Built on Dr. Matt Mahoney's ZPAQ technology, zpaqfranz goes far beyond tradition
 - **Advanced deduplication** - avoid storing the same data twice, saving storage space and bandwidth.
 - **Fully portable** - no installation required.
 
+### Update (NVMe to NVMe) on AMD Ryzen 7900 of ~480GB Windows 11 C: 
+https://github.com/user-attachments/assets/935ad7c7-eeb0-4ef3-babf-6ce03fd22c72
+
 #### 💾 Live Backup & Disaster Recovery
 
 - **Live Windows disk imaging** - back up the C: partition without shutting down the computer.
