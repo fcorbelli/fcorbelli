@@ -1,6 +1,7 @@
 <div align="center">
 
-<img height="150" src="https://www.francocorbelli.it/nuovosito/immagini/testone.jpg" style="border-radius: 50%"/>
+<img width="200" height="150" alt="io_piccolo" src="https://github.com/user-attachments/assets/d4bf3d56-449d-4c66-9387-17bfce959d07" />
+
 
 # dott. Franco Corbelli
 
