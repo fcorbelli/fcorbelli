@@ -4,7 +4,7 @@
 
 # dott. Franco Corbelli
 
-> *I build fast, append-only backup tools that survive ransomware — and forensic imaging tools that hold up in court*
+> *I build fast, append-only backup tools that survive ransomware - and forensic imaging tools*
 
 Developer from Italy &nbsp;·&nbsp; ⚙️ Systems programmer &nbsp;·&nbsp; 🗜 Compression enthusiast &nbsp;·&nbsp; 🔍 Digital forensics
 
@@ -20,7 +20,7 @@ Developer from Italy &nbsp;·&nbsp; ⚙️ Systems programmer &nbsp;·&nbsp; �
 
 ## 👋 About Me
 
-I'm an Italian developer interested in **making data last forever** — safely, efficiently, and without trusting the cloud with your secrets.
+I'm an Italian developer interested in **making data last forever** - safely, efficiently, and without trusting the cloud with your secrets.
 
 My focus areas:
 
@@ -35,24 +35,62 @@ I also happen to love 🐱 **Ragdoll** and **Norwegian Forest Cats**.
 
 ## 🚀 Featured Projects
 
+
+
 ### 🗜 [zpaqfranz](https://github.com/fcorbelli/zpaqfranz)
 
-**ZPAQ-based compression and backup tool — ransomware-resistant by design**
+**High-performance compression, deduplicated backup, disaster recovery and digital forensics - in a single tool.**
 
-Built on Dr. Matt Mahoney's ZPAQ technology, zpaqfranz adds:
+Built on Dr. Matt Mahoney's ZPAQ technology, zpaqfranz goes far beyond traditional archiving.
 
-- 🔒 **Append-only incremental backups** → previous backups are never overwritten
-- ☁️ **Efficient cloud transfers** via `rsync --append` or internal append mechanism
-- ♾️ **Immutable history** → all versions kept forever unless explicitly deleted
-- 🧩 **Cross-platform** → Windows, Linux, macOS, FreeBSD, Solaris and many more...
+| ⚡ Up to 3× faster than 7-Zip | 🚀 1 GB/s+ throughput | ⏱️ Under 30s image updates |
+|:---:|:---:|:---:|
+| High-speed compression | Real-world performance | Live Windows system backups |
+
+#### ⚡ Performance & Compression
+
+- **Blazing-fast compression** - hardware acceleration, massive multicore parallelism and high-speed SSD support.
+- **1 GB/s+ real-world throughput** - scales from low-power NAS devices to high-end workstations and servers.
+- **Advanced deduplication** - avoid storing the same data twice, saving storage space and bandwidth.
+- **Fully portable** - no installation required.
+
+#### 💾 Live Backup & Disaster Recovery
+
+- **Live Windows disk imaging** - back up the C: partition without shutting down the computer.
+- **Sub-30-second incremental image updates** - powered by deduplication, without installing backup software.
+- **Mount archives as filesystems** - browse backup contents and recover individual files with ease.
+- **File-level backup and restore of C:** - back up and restore Windows system files with maximum compression efficiency.
+- **Versioned backups** - recover previous versions of your data without losing backup history.
+
+#### 🛡️ Security & Ransomware Resistance
+
+- **Append-only architecture** - preserve previous backup versions without overwriting existing data.
+- **Dual-layer encryption** - use AES, ChaCha, or BOTH on the same archive.
+- **Advanced integrity verification** - from fast checks to paranoid-level data verification.
+- **Long-term archival** - retain decades of data and historical file versions.
+
+#### ☁️ Cloud, NAS & Virtualization
+
+- **Easy cloud integration** - Google Drive and other cloud storage providers.
+- **Bandwidth-efficient transfers** - upload only appended archive data where supported.
+- **Native NAS support** - including QNAP and Synology, even on low-power hardware.
+- **Native VMware ESXi support** - runs directly INSIDE the ESXi hypervisor.
+- **Proxmox integration** - dedicated encrypted and deduplicated backups.
+- **ZFS support** - dedicated functionality for ZFS environments.
+- **MySQL/MariaDB backups** - space-efficient database archiving via mysqldump.
+- **Cross-platform** - Windows, Linux, macOS, FreeBSD, Solaris and more.
+
+#### 🔍 Digital Forensics
+
+- **Bit-perfect forensic disk imaging.**
+- **SHA-256 integrity verification.**
+- **Acquisition reports and chain-of-custody support.**
 
 <div align="center">
+
+**One tool. Multiple platforms. Decades of data.**
 
 <img src="https://www.francocorbelli.it/zpaqfranz/zpaqfranz.jpg" height="200"/>
-
-</div>
-
-<div align="center">
 
 [![GitHub stars](https://img.shields.io/github/stars/fcorbelli/zpaqfranz?style=social)](https://github.com/fcorbelli/zpaqfranz)
 &nbsp;
@@ -60,9 +98,13 @@ Built on Dr. Matt Mahoney's ZPAQ technology, zpaqfranz adds:
 <img src="https://img.shields.io/badge/SourceForge-zpaqfranz-orange?style=flat&logo=sourceforge"/>
 </a>
 
-**⭐ Please leave a review on SourceForge — it really helps!**
+**⭐ Please leave a review on SourceForge - it really helps!**
 
 </div>
+
+*Performance figures depend on hardware, dataset,
+compression settings and the amount of changed data.
+Designed to take full advantage of modern hardware.*
 
 ---
 
@@ -70,7 +112,7 @@ Built on Dr. Matt Mahoney's ZPAQ technology, zpaqfranz adds:
 
 **Open-source cross-platform GUI for zpaqfranz**
 
-Makes ZPAQ technology accessible to everyone — no command line needed.
+Makes ZPAQ technology accessible to everyone - no command line needed.
 
 - 🖥️ Portable GUI for Windows, macOS, Linux
 - ⚡ Compile once, run almost identically everywhere
@@ -84,7 +126,7 @@ Makes ZPAQ technology accessible to everyone — no command line needed.
 <img src="https://img.shields.io/badge/SourceForge-catpaq-orange?style=flat&logo=sourceforge"/>
 </a>
 
-**⭐ Please leave a review on SourceForge — it really helps!**
+**⭐ Please leave a review on SourceForge - it really helps!**
 
 </div>
 
@@ -102,10 +144,10 @@ zpaqfranz:           v1 + v2 + v3   (ALL versions kept FOREVER)
 ```
 
 **Core principles:**
-- ✅ **Never overwrite** — always append
-- ✅ **Incremental** — only changes are transferred
-- ✅ **Verifiable** — checksums on everything
-- ✅ **Cloud-compatible** — works with any storage that supports append
+- ✅ **Never overwrite** - always append
+- ✅ **Incremental** - only changes are transferred
+- ✅ **Verifiable** - checksums on everything
+- ✅ **Cloud-compatible** - works with any storage that supports append
 
 ---
 
@@ -114,10 +156,10 @@ zpaqfranz:           v1 + v2 + v3   (ALL versions kept FOREVER)
 zpaqfranz includes dedicated extensions for **computer forensics and legal evidence handling**, following Italian and international standards.
 
 ### Forensic disk imaging
-- 📀 **Bit-perfect image acquisition** — full sector-by-sector copies of drives and media
-- 🔐 **SHA-256 hashing** — the standard required by Italian law (*Legge 48/2008*) for evidence integrity
-- 📋 **Automatic acquisition reports** — timestamped logs ready for court submission
-- 🔗 **Chain of custody support** — every operation is logged and verifiable
+- 📀 **Bit-perfect image acquisition** - full sector-by-sector copies of drives and media
+- 🔐 **SHA-256 hashing** - the standard required by Italian law (*Legge 48/2008*) for evidence integrity
+- 📋 **Automatic acquisition reports** - timestamped logs ready for court submission
+- 🔗 **Chain of custody support** - every operation is logged and verifiable
 
 ### Why SHA-256 matters in Italian forensics
 Italian law (*Legge 48/2008*, ratifying the Budapest Convention on Cybercrime) mandates that digital evidence must be acquired without alteration and its integrity verified with a cryptographic hash. SHA-256 is the accepted standard in Italian courts and law enforcement.
